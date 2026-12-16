@@ -16,3 +16,6 @@ Credit_Card_Fraud_Detection/
 ├── model_config.pkl              # Saved decision threshold and feature metadata
 ├── requirements.txt              # Python dependencies
 └── README.md                     # Project documentation
+# 💳 Credit Card Fraud Detection
+
+**Live Demo:** [Launch Credit Card Fraud Detection App](https://creditcardfrauddetection-jrwfunocj2i8n4hckukqht.streamlit.app)
