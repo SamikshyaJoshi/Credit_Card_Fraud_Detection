@@ -47,4 +47,4 @@ Credit_Card_Fraud_Detection/
 
 ## Live Demo
 
-https://creditcardfrauddetection-jrwfunocj2i8n4hckukqht.streamlit.app
+https://car-price-prediction-8ndytbryh9xylvu5buzsfs.streamlit.app/
